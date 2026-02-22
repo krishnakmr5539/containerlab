@@ -1,0 +1,20 @@
+test@test:~$ cat test.yml
+name: test
+
+topology:
+  nodes:
+    spine1:
+            kind: juniper_vjunosswitch
+            image: vrnetlab/juniper_vjunos-switch:23.1R1.8
+
+    leaf1:
+            kind: juniper_vjunosswitch
+            image: vrnetlab/juniper_vjunos-switch:23.1R1.8
+
+
+
+
+  links:
+          - endpoints: ["leaf1:eth1", "spine1:eth1"]
+test@test:~$
+test@test:~$
